@@ -23,5 +23,6 @@ PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="missi-user 16 BP2A.250605.031.A3 OS3.0.305.0.WMKCNXM release-keys" \
     BuildFingerprint=Redmi/socrates/socrates:16/BP2A.250605.031.A3/OS3.0.305.0.WMKCNXM:user/release-keys \
+    BuildSystemFingerprint=Xiaomi/missi/missi:16/BP2A.250605.031.A3/OS3.0.305.0.WMKCNXM:user/release-keys \
     DeviceProduct=socrates \
     SystemName=socrates
